@@ -1,0 +1,21 @@
+{
+  "mirrors": {
+    "hitmo": [
+      "https://rus.hitmotop.com",
+      "https://eu.hitmotop.com"
+    ],
+    "zaycev": [
+      "https://zaycev.net"
+    ]
+  },
+  "update": {
+    "latestVersionCode": 16,
+    "latestVersionName": "1.0.14",
+    "changelog": "Живой OLED-фон, Slowed/Nightcore, свайпы по трекам и обложке",
+    "downloadUrl": "https://t.me/Pleermusic"
+  },
+  "announcement": {
+    "id": 0,
+    "text": ""
+  }
+}
