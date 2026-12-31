@@ -9,9 +9,9 @@
     ]
   },
   "update": {
-    "latestVersionCode": 19,
-    "latestVersionName": "1.0.20",
-    "changelog": "Живой OLED-фон, Slowed/Nightcore, свайпы по трекам и обложке",
+    "latestVersionCode": 20,
+    "latestVersionName": "1.2.0",
+    "changelog": "Живой OLED-фон, плавные анимации, Slowed/Nightcore, свайпы по обложке и трекам, кнопка импорта в Поиске, плавное затухание таймера сна и удалённые зеркала."),
     "downloadUrl": "https://t.me/Pleermusic"
   },
   "announcement": {
